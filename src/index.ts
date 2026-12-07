@@ -601,8 +601,8 @@ const html = `<!DOCTYPE html>
       if (!done.length) return;
 
       const zip = new JSZip();
-      done.forEach(function(f, i) {
-        zip.file(i + "_" + f.outName, f.blob);
+      done.forEach(function(f) {
+        zip.file(f.outName, f.blob);
       });
 
       zipBtn.disabled = true;
